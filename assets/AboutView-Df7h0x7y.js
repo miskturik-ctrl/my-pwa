@@ -1,0 +1,1 @@
+import{_ as o,c as a,a as t,o as s}from"./index-D4NsRvbZ.js";const n={},u={class:"about"};function r(l,e){return s(),a("div",u,[...e[0]||(e[0]=[t("h2",null,"Pagina About",-1),t("p",null,"Questa è la pagina About del tuo progetto Vue 3.",-1),t("p",null,"Il routing è gestito da Vue Router 4.",-1)])])}const d=o(n,[["render",r],["__scopeId","data-v-8bbd6a2f"]]);export{d as default};
